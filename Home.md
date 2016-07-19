@@ -9,4 +9,5 @@ Welcome to the - wiki!
     2. Markdown最常用语法
         * 列表
         * 超链接
+>[Google](http://www.google.com/)
 ===================================
